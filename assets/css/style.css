@@ -695,3 +695,5 @@ html,body{overflow-x:hidden}
   .strength{grid-template-columns:1fr;text-align:left}
   .strength__photo{grid-row:auto;width:110px;height:110px}
 }
+.nav .btn--sm{white-space:nowrap;flex:none}
+@media (max-width:640px){.nav__name em{display:none}}
